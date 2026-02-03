@@ -1,0 +1,159 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* BACKGROUND */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* MAIN CARD */
+.container {
+  width: 380px;
+  padding: 30px;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+
+  text-align: center;
+  color: white;
+}
+
+/* TITLE */
+h1 {
+  margin-bottom: 20px;
+  font-size: 26px;
+}
+
+/* INPUT SECTION */
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+/* ADD BUTTON */
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background: #ffcc00;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* COUNTER */
+#counter {
+  margin: 10px 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* LIST */
+ul {
+  list-style: none;
+  margin-top: 10px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+/* TASK ITEM */
+li {
+  background: white;
+  color: black;
+
+  padding: 10px 12px;
+  margin-bottom: 10px;
+
+  border-radius: 10px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+li:hover {
+  transform: translateX(5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* COMPLETED */
+.completed {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+/* DELETE ICON */
+.delete {
+  cursor: pointer;
+  font-size: 18px;
+  color: crimson;
+  transition: 0.2s;
+}
+
+.delete:hover {
+  transform: scale(1.2);
+}
+
+/* SCROLLBAR */
+ul::-webkit-scrollbar {
+  width: 5px;
+}
+
+ul::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+/* MOBILE */
+@media(max-width: 450px) {
+  .container {
+    width: 95%;
+  }
+}
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.filters button {
+  background: white;
+  color: #333;
+  padding: 6px 10px;
+  font-size: 12px;
+  border-radius: 8px;
+}
+
+.filters button:hover {
+  background: #ffcc00;
+}
